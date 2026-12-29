@@ -1,3 +1,5 @@
+> Patched copy with decoder fallback turned on. See [PATCH.md](PATCH.md). The rest of this file is the upstream README.
+
 # video\_player\_android
 
 The Android implementation of [`video_player`][1].

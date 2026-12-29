@@ -28,6 +28,11 @@ android {
     namespace = "io.flutter.plugins.videoplayer"
     compileSdk = flutter.compileSdkVersion
 
+    // Suraasa patch: DecoderFallbackRenderersFactory reads BuildConfig.DEBUG.
+    buildFeatures {
+        buildConfig = true
+    }
+
     defaultConfig {
         minSdkVersion 24
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
